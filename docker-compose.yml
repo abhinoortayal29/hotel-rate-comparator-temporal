@@ -1,0 +1,10 @@
+# Optional local Temporal dev server using Docker.
+# Alternatively, install the Temporal CLI and run: temporal server start-dev
+services:
+  temporal:
+    image: temporalio/temporal:latest
+    container_name: hotel-comparator-temporal
+    command: ["server", "start-dev", "--ip", "0.0.0.0"]
+    ports:
+      - "7233:7233"
+      - "8233:8233"
